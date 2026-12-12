@@ -1,5 +1,12 @@
 # The Last Express Gold Edition 简体中文补丁
 
+| 存档管理 | 游戏提示 |
+| :---: | :---: |
+| ![存档管理](https://raw.githubusercontent.com/waldere-furnace/last-express-gold-zh/1bd2b539be9b919a03b90ad095d58d906c299e85/screenshots/save-management.jpg) | ![游戏提示](https://raw.githubusercontent.com/waldere-furnace/last-express-gold-zh/1bd2b539be9b919a03b90ad095d58d906c299e85/screenshots/in-game-hint.jpg) |
+| **剧情对白** | **走廊对白** |
+| ![剧情对白字幕](https://raw.githubusercontent.com/waldere-furnace/last-express-gold-zh/1bd2b539be9b919a03b90ad095d58d906c299e85/screenshots/dialogue-subtitles.jpg) | ![走廊对白字幕](https://raw.githubusercontent.com/waldere-furnace/last-express-gold-zh/1bd2b539be9b919a03b90ad095d58d906c299e85/screenshots/ambient-subtitles.jpg) |
+| **人物档案** | **《火鸟》手稿** |
+| ![马克斯的人物档案](https://raw.githubusercontent.com/waldere-furnace/last-express-gold-zh/1bd2b539be9b919a03b90ad095d58d906c299e85/screenshots/character-biography.jpg) | ![《火鸟》手稿](https://raw.githubusercontent.com/waldere-furnace/last-express-gold-zh/1bd2b539be9b919a03b90ad095d58d906c299e85/screenshots/firebird-manuscript.jpg) |
 **Windows Steam 版 · v1.0.1 · AI 汉化 + 人工校验**
 
 ## [点这里下载一键安装版（ZIP，约 74 MB）](https://github.com/waldere-furnace/last-express-gold-zh/releases/download/v1.0.1/LastExpress-Gold-ZH-v1.0.1.zip)
