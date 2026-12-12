@@ -4,10 +4,6 @@
 
 ## [点这里下载简体中文补丁（ZIP，约 74 MB）](https://github.com/waldere-furnace/last-express-gold-zh/releases/download/v1.0.0/LastExpress-Gold-ZH-v1.0.0.zip)
 
-只需下载 `LastExpress-Gold-ZH-v1.0.0.zip` 这一个文件。右键点击压缩包，选择「全部解压」，再按下面的步骤安装。
-
-如果在下载页看到 `SHA256SUMS.txt` 和 `Source code`，都可以跳过。前者用来检查文件是否下载完整，后者是源码包。
-
 [查看游戏内截图和版本说明](https://github.com/waldere-furnace/last-express-gold-zh/releases/tag/v1.0.0)
 
 ## 怎么安装
@@ -16,14 +12,14 @@
 
 1. **打开游戏文件夹。** 在 Steam 库里右键点击游戏，选择「管理 → 浏览本地文件」。看到 `TheLastExpressSteam.exe` 就找对了。先别关这个窗口，等会儿要复制它的地址。
 2. **打开解压后的补丁文件夹。** 找到 `Install.ps1`，按 `Ctrl + L` 选中窗口顶部的地址栏，输入 `powershell`，按回车。会弹出一个命令窗口。
-3. **复制下面这一整行**，粘贴到命令窗口里，按回车。整行照抄就行，无需修改。
+3. **复制下面这一整行**，粘贴到powershell命令窗口里，按回车。
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Install.ps1 -GameRoot (Read-Host '请粘贴游戏文件夹路径，然后按回车')
 ```
 
 4. **粘贴游戏文件夹的地址。** 看到提示后，切回第 1 步打开的游戏文件夹，按 `Ctrl + L` 选中地址，再按 `Ctrl + C` 复制。回到命令窗口，按 `Ctrl + V` 粘贴，按回车。
-5. **从 Steam 正常启动游戏。** 等窗口显示 `Chinese patch v1.0.0 installed`，就可以关掉窗口了。进入游戏后，语言选 **English**，并**开启字幕**。汉化使用英文选项，菜单里不会多出「简体中文」。
+5. **从 Steam 正常启动游戏。** 等窗口显示 `Chinese patch v1.0.0 installed`，就可以关掉窗口了。进入游戏后，语言选择 **English**，并**开启字幕**。汉化使用英文选项，菜单里不会多出「简体中文」。
 
 安装前会自动检查游戏版本并备份原文件。请保留解压后的补丁文件夹和游戏目录里的 `.tle-zh-pilot-backup`，恢复原版时会用到。
 
