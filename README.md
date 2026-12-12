@@ -1,37 +1,26 @@
 # The Last Express Gold Edition 简体中文补丁
 
-**Windows Steam 版 · v1.0.0 · AI 汉化 + 人工校验**
+**Windows Steam 版 · v1.0.1 · AI 汉化 + 人工校验**
 
-## [点这里下载简体中文补丁（ZIP，约 74 MB）](https://github.com/waldere-furnace/last-express-gold-zh/releases/download/v1.0.0/LastExpress-Gold-ZH-v1.0.0.zip)
+## [点这里下载一键安装版（ZIP，约 74 MB）](https://github.com/waldere-furnace/last-express-gold-zh/releases/download/v1.0.1/LastExpress-Gold-ZH-v1.0.1.zip)
 
-[查看游戏内截图和版本说明](https://github.com/waldere-furnace/last-express-gold-zh/releases/tag/v1.0.0)
+只需下载 **LastExpress-Gold-ZH-v1.0.1.zip**。页面底部的 `SHA256SUMS.txt` 和 `Source code` 都可以跳过。
 
 ## 怎么安装
 
-先退出游戏，预留约 3 GB 空间。安装时会用到两个文件夹，建议都开着。
+1. 退出游戏，预留约 3 GB 空间。右键点击下载好的压缩包，选择 **全部解压**。
+2. 打开解压后的文件夹，双击 **一键安装汉化.cmd**。安装程序会自动查找 Steam 游戏目录，检查文件并备份原版。请等到窗口显示 **安装成功** 再关闭。
+3. 从 Steam 正常启动游戏。语言选 **English**，并**打开字幕**。汉化使用英文选项，语言列表里不会多出「简体中文」。
 
-1. **打开游戏文件夹。** 在 Steam 库里右键点击游戏，选择「管理 → 浏览本地文件」。看到 `TheLastExpressSteam.exe` 就找对了。先别关这个窗口，等会儿要复制它的地址。
-2. **打开解压后的补丁文件夹。** 找到 `Install.ps1`，按 `Ctrl + L` 选中窗口顶部的地址栏，输入 `powershell`，按回车。会弹出一个命令窗口。
-3. **复制下面这一整行**，粘贴到powershell命令窗口里，按回车。
+如果 Windows 隐藏了扩展名，双击「一键安装汉化」即可。请保留解压后的文件夹和游戏目录里的 `.tle-zh-pilot-backup` 备份。
 
-```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Install.ps1 -GameRoot (Read-Host '请粘贴游戏文件夹路径，然后按回车')
-```
+**弹出文件夹选择框怎么办？** 自动查找没有找到游戏，或者找到了多个副本。在 Steam 库里右键游戏，选择「管理 → 浏览本地文件」，再在选择框里选中包含 `TheLastExpressSteam.exe` 的文件夹。
 
-4. **粘贴游戏文件夹的地址。** 看到提示后，切回第 1 步打开的游戏文件夹，按 `Ctrl + L` 选中地址，再按 `Ctrl + C` 复制。回到命令窗口，按 `Ctrl + V` 粘贴，按回车。
-5. **从 Steam 正常启动游戏。** 等窗口显示 `Chinese patch v1.0.0 installed`，就可以关掉窗口了。进入游戏后，语言选择 **English**，并**开启字幕**。汉化使用英文选项，菜单里不会多出「简体中文」。
+**怎么恢复原版？** 退出游戏，双击 **恢复原版.cmd**，按 **Y** 再按回车确认。安装和恢复都保留游戏存档与已解锁的人物档案。
 
-安装前会自动检查游戏版本并备份原文件。请保留解压后的补丁文件夹和游戏目录里的 `.tle-zh-pilot-backup`，恢复原版时会用到。
+**已装过 v1.0.0？** 汉化内容相同，能正常玩的朋友不用重装。这一版简化了安装和恢复流程，免去手动输入命令和修改路径的步骤。
 
-## 怎么恢复原版
-
-退出游戏，按上面第 2 步在补丁文件夹里打开 PowerShell。这次复制下面这行，按回车后，再按第 4 步粘贴游戏文件夹的地址。
-
-```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Restore.ps1 -GameRoot (Read-Host '请粘贴游戏文件夹路径，然后按回车')
-```
-
-看到 `Restore finished` 就恢复好了。安装和恢复都不会改动游戏存档。
+[查看游戏内截图和版本说明](https://github.com/waldere-furnace/last-express-gold-zh/releases/latest)
 
 ## 汉化了哪些内容
 
@@ -41,8 +30,8 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Restore.ps1 -GameRoot 
 
 ## 常见问题
 
-**安装时出现红字，怎么办？**  
-先确认游戏已经关闭，并检查两个位置。打开 PowerShell 的文件夹里应该有 `Install.ps1`，按提示粘贴的地址里应该有 `TheLastExpressSteam.exe`。如果仍提示文件不兼容，可能是游戏更新过或装过其他补丁。装过旧测试版的玩家，请先用旧版自带的恢复脚本还原游戏。
+**安装提示未完成，怎么办？**  
+先确认游戏已退出，补丁已完整解压，游戏所在磁盘空间足够。若提示游戏文件或备份与预期不符，请保留备份，记下报错并反馈。若装过早期测试版，请先用对应的恢复脚本还原。
 
 **画面超出屏幕怎么办？**  
 右键点击 `TheLastExpressSteam.exe`，打开「属性 → 兼容性 → 更改高 DPI 设置」，尝试调整高 DPI 缩放选项。纸面小字放大后可能仍有锯齿。
@@ -53,10 +42,10 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Restore.ps1 -GameRoot 
 <details>
 <summary>如何检查下载是否完整（可选）</summary>
 
-如果担心压缩包损坏，可以下载[校验文件 SHA256SUMS.txt](https://github.com/waldere-furnace/last-express-gold-zh/releases/download/v1.0.0/SHA256SUMS.txt)，用记事本打开。然后打开存放原始 ZIP 压缩包的文件夹，在地址栏输入 `powershell`，按回车，再运行下面这行。
+如果担心压缩包损坏，可以下载[校验文件 SHA256SUMS.txt](https://github.com/waldere-furnace/last-express-gold-zh/releases/download/v1.0.1/SHA256SUMS.txt)，用记事本打开。然后打开存放原始 ZIP 压缩包的文件夹，在地址栏输入 `powershell`，按回车，再运行下面这行。
 
 ```powershell
-Get-FileHash .\LastExpress-Gold-ZH-v1.0.0.zip -Algorithm SHA256
+Get-FileHash .\LastExpress-Gold-ZH-v1.0.1.zip -Algorithm SHA256
 ```
 
 把结果中 `Hash` 一栏的长串字母和数字，与记事本里文件名前的那一串对照。大小写可以忽略。如果内容不同，请先别安装，重新下载补丁。
@@ -65,7 +54,7 @@ Get-FileHash .\LastExpress-Gold-ZH-v1.0.0.zip -Algorithm SHA256
 
 ## 版本与致谢
 
-适用于 Windows Steam 版（App ID 252710，已验证 build 911634）。v1.0.0 修复了章节标题逐字出现时可能乱码的问题，修复已通过离线测试，动画效果仍待游戏内复核。
+适用于 Windows Steam 版（App ID 252710，已验证 build 911634）。章节标题乱码的修复通过了离线测试，游戏内动画仍待复核。
 
 英语对白转写与时间轴参考了 egrechnikov 的[社区英文字幕补完](https://steamcommunity.com/app/252710/discussions/0/487877107137426043/)，在此致谢。
 
