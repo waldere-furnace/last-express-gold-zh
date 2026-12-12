@@ -4,7 +4,6 @@
 
 ## [点这里下载一键安装版（ZIP，约 74 MB）](https://github.com/waldere-furnace/last-express-gold-zh/releases/download/v1.0.1/LastExpress-Gold-ZH-v1.0.1.zip)
 
-只需下载 **LastExpress-Gold-ZH-v1.0.1.zip**。页面底部的 `SHA256SUMS.txt` 和 `Source code` 都可以跳过。
 
 ## 怎么安装
 
